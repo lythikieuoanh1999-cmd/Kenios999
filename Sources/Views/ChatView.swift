@@ -1304,7 +1304,7 @@ struct ImageGenerationView: View {
                             VStack {
                                 Image(uiImage: uiImage)
                                     .resizable()
-                                    .aspectRatio(content: .fit)
+                                    .aspectRatio(contentMode: .fit) // ← THAY ĐỔI: 'content' không phải tham số hợp lệ, đúng là 'contentMode'
                                     .frame(maxWidth: .infinity)
                                     .clipShape(RoundedRectangle(cornerRadius: 12))
                                 
